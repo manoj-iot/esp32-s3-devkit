@@ -1,0 +1,18 @@
+Reference,Part,Quantity,Footprint
+"C1,C2",10uF,2,Capacitor_SMD:C_0805_2012Metric
+C3,22uF,1,Capacitor_SMD:C_0805_2012Metric
+"C4,C5",0.1uF,2,Capacitor_SMD:C_0603_1608Metric
+C6,1uF,1,Capacitor_SMD:C_0603_1608Metric
+D1,Power LED (any colour),1,LED_SMD:LED_0603_1608Metric
+D2,WS2812B-2020,1,LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm
+F1,"Resettable fuse, 1 A hold",1,Fuse:Fuse_1206_3216Metric
+J1,"USB-C connector, GCT USB4105",1,Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal
+"J2,J3","Pin header 1x20, 2.54 mm",2,Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical
+"R1,R2",5.1k,2,Resistor_SMD:R_0603_1608Metric
+R3,10k,1,Resistor_SMD:R_0603_1608Metric
+R4,1k,1,Resistor_SMD:R_0603_1608Metric
+SW1,"BOOT button, PTS810",1,Button_Switch_SMD:SW_SPST_PTS810
+SW2,"RESET button, PTS810",1,Button_Switch_SMD:SW_SPST_PTS810
+U1,ESP32-S3-WROOM-1-N16R8,1,RF_Module:ESP32-S3-WROOM-1
+U2,AP7361C-33E,1,Package_TO_SOT_SMD:SOT-223-3_TabPin2
+U3,USBLC6-2SC6,1,Package_TO_SOT_SMD:SOT-23-6
