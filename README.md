@@ -4,6 +4,8 @@ An ESP32-S3 development board with USB-C, designed in KiCad 10.
 
 ![3D view of the board](images/01_hero.png)
 
+> **Version:** v0.1 ([changelog](CHANGELOG.md))
+>
 > **Status:** this is a design-only project. The board has not been built or tested. KiCad's design check shows 0 errors and 0 unrouted connections.
 
 ## Features
